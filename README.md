@@ -26,7 +26,19 @@ To build a C program that prints integer, float,character, and string literals o
 ### Step 4: 
    Stop
 # Program:
+#include <stdio.h>
+
+int main() {
+    printf("Integer literal: %d\n", 42);
+    printf("Float literal: %f\n", 3.14);
+    printf("Character literal: %c\n", 'A');
+    printf("String literal: %s\n", "Hello, World!");
+
+    return 0;
+}
 # Output:
+<img width="1920" height="1080" alt="Screenshot (149)" src="https://github.com/user-attachments/assets/3ddb1c8e-5211-465f-9692-ae4e36fbe21b" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -57,7 +69,25 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6:  
   Stop
 # Program:
+#include <stdio.h>
+
+#define PI 3.14159
+
+int main() {
+    const int MAX_ATTEMPTS = 3;
+    float radius = 5.0;
+    float area = PI * radius * radius;
+
+    printf("Macro Constant (PI): %.5f\n", PI);
+    printf("Constant Variable (MAX_ATTEMPTS): %d\n", MAX_ATTEMPTS);
+    printf("Calculated Area: %.2f\n", area);
+
+    return 0;
+}
 # Output:
+
+<img width="1920" height="1080" alt="Screenshot (150)" src="https://github.com/user-attachments/assets/4f9c93ef-b00f-4bcb-925b-8693a04cd69d" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -81,7 +111,24 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 5:    
    Stop
 # Program:
+#include <stdio.h>
+
+int main() {
+    int integerVar = 25;
+    float floatVar = 3.14f;
+    double doubleVar = 123.456789;
+    char charVar = 'A';
+
+    printf("Integer: %d\n", integerVar);
+    printf("Float: %.2f\n", floatVar);
+    printf("Double: %.6lf\n", doubleVar);
+    printf("Character: %c\n", charVar);
+
+    return 0;
+}
 # Output:
+<img width="1920" height="1080" alt="Screenshot (153)" src="https://github.com/user-attachments/assets/b3f99ebe-2c34-47ee-860a-379cb33e996d" />
+
 # Result: 
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
@@ -120,7 +167,30 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+#include <stdio.h>
+
+int main() {
+    int a, b;
+    scanf("%d %d", &a, &b);
+
+    printf("Addition: %d\n", a + b);
+    printf("Subtraction: %d\n", a - b);
+    printf("Multiplication: %d\n", a * b);
+    printf("Division: %d\n", a / b);
+    printf("Modulus: %d\n", a % b);
+
+    printf("Bitwise AND: %d\n", a & b);
+    printf("Bitwise OR: %d\n", a | b);
+    printf("Bitwise XOR: %d\n", a ^ b);
+    printf("Bitwise NOT (a): %d\n", ~a);
+    printf("Left Shift (a << 1): %d\n", a << 1);
+    printf("Right Shift (a >> 1): %d\n", a >> 1);
+
+    return 0;
+}
 # Output:
+<img width="1920" height="1080" alt="Screenshot (151)" src="https://github.com/user-attachments/assets/5cbe5f02-bc55-4fa5-a9b6-ee927f68b9c6" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -165,7 +235,26 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+#include <stdio.h>
+
+int main() {
+    char ch;
+    scanf(" %c", &ch);
+
+    ((ch >= 'a' && ch <= 'z') || (ch >= 'A' && ch <= 'Z')) ? 
+        ((ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u' ||
+          ch == 'A' || ch == 'E' || ch == 'I' || ch == 'O' || ch == 'U') ? 
+            printf("%c is a vowel.\n", ch) : 
+            printf("%c is a consonant.\n", ch)) :
+    (ch >= '0' && ch <= '9') ? 
+        printf("%c is a digit.\n", ch) : 
+        printf("%c is a special symbol.\n", ch);
+
+    return 0;
+}
 # Output:
+<img width="1920" height="1080" alt="Screenshot (152)" src="https://github.com/user-attachments/assets/25e77556-0c75-46e1-ab6b-2906cdfaa0c8" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
